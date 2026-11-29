@@ -178,6 +178,7 @@ Shell          1
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/BilalChisti12/LeetCode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/BilalChisti12/LeetCode/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3285-find-indices-of-stable-mountains](https://github.com/BilalChisti12/LeetCode/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
+| [3427-sum-of-variable-length-subarrays](https://github.com/BilalChisti12/LeetCode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/BilalChisti12/LeetCode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/BilalChisti12/LeetCode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/BilalChisti12/LeetCode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -367,6 +368,7 @@ Shell          1
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/BilalChisti12/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/BilalChisti12/LeetCode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [3427-sum-of-variable-length-subarrays](https://github.com/BilalChisti12/LeetCode/tree/main/3427-sum-of-variable-length-subarrays/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
