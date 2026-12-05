@@ -6,9 +6,9 @@
 ## LeetCode Progress
 
 Problems Solved: 305
-Total Solutions: 451
+Total Solutions: 452
 
-Java           327
+Java           328
 MD             111
 SQL            7
 JavaScript     3
