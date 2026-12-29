@@ -5,11 +5,11 @@
 <!-- LEETCODE_STATS_START -->
 ## LeetCode Progress
 
-Problems Solved: 309
-Total Solutions: 468
+Problems Solved: 310
+Total Solutions: 470
 
-Java           340
-MD             115
+Java           341
+MD             116
 SQL            7
 JavaScript     3
 C#             1
