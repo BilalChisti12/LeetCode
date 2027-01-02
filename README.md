@@ -74,6 +74,7 @@ Shell          1
 | [1678-goal-parser-interpretation](https://github.com/BilalChisti12/LeetCode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/BilalChisti12/LeetCode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/BilalChisti12/LeetCode/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/BilalChisti12/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1816-truncate-sentence](https://github.com/BilalChisti12/LeetCode/tree/main/1816-truncate-sentence/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/BilalChisti12/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/BilalChisti12/LeetCode/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -244,6 +245,7 @@ Shell          1
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/BilalChisti12/LeetCode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/BilalChisti12/LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/BilalChisti12/LeetCode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/BilalChisti12/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/BilalChisti12/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2418-sort-the-people](https://github.com/BilalChisti12/LeetCode/tree/main/2418-sort-the-people/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/BilalChisti12/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
